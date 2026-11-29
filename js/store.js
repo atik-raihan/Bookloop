@@ -69,9 +69,9 @@ const Store = (() => {
     const now = Date.now();
 
     const users = [
-      { id: 'u_nusrat', name: 'Nusrat', email: 'nusrat@demo.test', password: 'demo1234', dept: 'CSE', semester: 5, joined: now - 120 * DAY },
-      { id: 'u_rafi', name: 'Rafi', email: 'rafi@demo.test', password: 'demo1234', dept: 'BBA', semester: 2, joined: now - 90 * DAY },
-      { id: 'u_tania', name: 'Tania', email: 'tania@demo.test', password: 'demo1234', dept: 'EEE', semester: 4, joined: now - 60 * DAY }
+      { id: 'u_antor', name: 'Antor', email: 'antor@demo.test', password: 'demo1234', dept: 'Computer Science', semester: 5, joined: now - 120 * DAY },
+      { id: 'u_adil', name: 'Adil', email: 'adil@demo.test', password: 'demo1234', dept: 'Architecture', semester: 2, joined: now - 90 * DAY },
+      { id: 'u_rohan', name: 'Rohan', email: 'rohan@demo.test', password: 'demo1234', dept: 'Talecommunicaton', semester: 4, joined: now - 60 * DAY }
     ];
 
     const mk = (id, sellerId, title, author, dept, semester, condition, original, price, description, spot, daysAgo) => ({

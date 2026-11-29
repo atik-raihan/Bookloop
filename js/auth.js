@@ -69,7 +69,7 @@
   });
 
   $('#fill-demo').addEventListener('click', () => {
-    $('#login-email').value = 'nusrat@demo.test';
+    $('#login-email').value = 'antor@demo.test';
     $('#login-password').value = 'demo1234';
     $('#login-password').focus();
   });
