@@ -2,7 +2,7 @@
 
 /*
  * BookLoop Project
- * Original Author: Your Friend's Name
+ * Original Author: Asad Al Adil
  * GitHub: https://github.com/aladil-cmd
  * Original Source:
  * https://github.com/aladil-cmd/BookLoop
