@@ -13,7 +13,7 @@ const CONFIG = {
   // Used by the price calculator on the home page and the "My shelf" summary.
   shopRate: 0.2,
 
-  departments: ['CSE', 'EEE', 'BBA', 'English', 'Science', 'Commerce', 'Humanities', 'Other'],
+  departments: ['Computer Science', 'Electrical & Electronics', 'Architecture', 'Grapics', 'Tourinsm', 'Civil', 'Textile','Talecommunicaton', 'Other'],
   semesters: [1, 2, 3, 4, 5, 6, 7, 8],
 
   conditions: [

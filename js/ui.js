@@ -220,7 +220,7 @@ function renderFooter() {
     h('div', { class: 'wrap footer-row' },
       h('div', { class: 'footer-brand' },
         h('p', { class: 'footer-logo' }, CONFIG.siteName),
-        h('p', { class: 'hand' }, `Made by ${CONFIG.builtBy} for ${CONFIG.college}`)),
+        h('p', { class: 'hand' }, `Made by Team Anaconda `)),
       h('p', { class: 'footer-note' },
         'Meet in a public place on campus and check the book before you pay. In this demo, accounts, listings and chats are saved only in your own browser.'),
       h('nav', { class: 'footer-links', 'aria-label': 'Footer' },

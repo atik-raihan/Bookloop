@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="bookloop css/book.css">
+<link rel="stylesheet" href="css/book.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -17,44 +17,15 @@
 
   <div class="wrap hero">
     <div>
-      <h1>Sell Your books Directly to Juniors.</h1>
-      <p class="hero-lead">Fair prices, campus meetups, instant cash. No shipping, no platfrom fees.</p>
+      <h1>Sell your books directly to juniors.</h1>
+      <p class="hero-lead">Fair prices, campus meetups, instant cash. No shipping, no platform fees.</p>
       <div class="hero-actions">
         <a class="btn btn-ink" href="sell.html">Sell a book</a>
         <a class="btn" href="browse.html">Find a book</a>
         <span class="hand" id="college-line"></span>
       </div>
     </div>
-
-    <div class="calc-wrap">
-      <div class="sticker">You set the price</div>
-      <section class="calc paper" aria-labelledby="calc-title">
-        <h2 id="calc-title">What is your book worth?</h2>
-        <div class="field">
-          <label for="calc-original">It cost me (<span class="cur"></span>)</label>
-          <input id="calc-original" type="number" inputmode="numeric" min="0" step="10" value="800">
-        </div>
-
-        <div class="calc-row shop"><span id="calc-shop-label">The shop pays</span><strong id="calc-shop"></strong></div>
-        <div class="bar shop"><i id="calc-shop-bar"></i></div>
-
-        <div class="field">
-          <label for="calc-percent">I sell it for <output id="calc-pct" for="calc-percent">50%</output> of the new price</label>
-          <input id="calc-percent" type="range" min="20" max="90" step="5" value="50">
-        </div>
-        <div class="calc-row you"><span>On BookLoop</span><strong id="calc-you"></strong></div>
-        <div class="bar you"><i id="calc-you-bar"></i></div>
-
-        <p class="calc-diff" id="calc-diff" aria-live="polite"></p>
-      </section>
-      <div class="calc-note">
-        <span class="hand">Adjust the slider to compare prices</span>
-      </div>
-    </div>
   </div>
-</main>
-
-<footer id="site-footer"></footer>
 
   <section class="board" aria-labelledby="how-title">
     <div class="wrap section">
@@ -119,10 +90,19 @@
         <h2>Got last semester's books on your shelf?</h2>
         <p class="hand">someone in the next batch needs them</p>
       </div>
-      <a class="btn btn-yellow" id="cta-main" href="auth.html#signup">Create a free account</a>
+      <a class="btn btn-accent" id="cta-main" href="auth.html#signup">Create a free account</a>
     </div>
   </section>
+</main>
+
+<footer id="site-footer"></footer>
 
 
+
+<script src="js/config.js"></script>
+<script src="js/store.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/home.js"></script>
 </body>
 </html>
+

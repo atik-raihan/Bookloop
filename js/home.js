@@ -3,7 +3,7 @@
 (async function () {
   const user = await initPage('home');
 
-  $('#college-line').textContent = `built for ${CONFIG.college} students`;
+  $('#college-line').textContent = ` `;
   $$('.cur').forEach((el) => { el.textContent = CONFIG.currency; });
 
   // If you're already logged in, the big button should take you to the sell form.
