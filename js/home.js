@@ -3,14 +3,14 @@
 (async function () {
   const user = await initPage('home');
 
-  $('#college-line').textContent = `Built for ${CONFIG.college} students.`;
+  $('#college-line').textContent = `Built for every students.`;
 
   const shopPct = Math.round(CONFIG.shopRate * 100);
   $('#shop-line').textContent = `The shop pays about ${shopPct}%. You can ask for 50%.`;
 
   // One chip per department. Each opens the browse page already filtered.
   $('#dept-chips').append(...CONFIG.departments.map((d) =>
-    h('a', { href: `browse.html?dept=${encodeURIComponent(d)}` }, d)));
+    h('a', { href : `browse.html?dept=${encodeURIComponent(d)}` }, d)));
 
   /* ---------- newest listings ---------- */
   const [books, users] = await Promise.all([Store.getBooks(), Store.getUsersMap()]);
