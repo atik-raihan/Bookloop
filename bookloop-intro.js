@@ -449,8 +449,19 @@
 
     // ---- the timeline (pure function of time)
     var titleEl = root.querySelector('.bl-title'), titleShown = false;
-    var STEP = 1.9, tmpTarget = new THREE.Vector3();
+    var STEP = 1.9;
+    var tmpTarget = new THREE.Vector3();
+
     function update(t) {
+      if (!tmpTarget || typeof tmpTarget.set !== 'function') {
+        tmpTarget = new THREE.Vector3();
+        }
+
+        if (doorPivot && doorPivot.rotation) {
+          var d = smooth((t - T.door0) / (T.door1 - T.door0));
+          doorPivot.rotation.y = d * 1.75;
+        }
+            
       var d = smooth((t - T.door0) / (T.door1 - T.door0));
       doorPivot.rotation.y = d * 1.75;
 
@@ -469,10 +480,15 @@
       camera.rotateZ(Math.cos(phase * 0.5) * 0.007 * amp);
 
       var c = smooth((t - T.cover0) / (T.cover1 - T.cover0));
-      coverPivot.rotation.z = c * 3.3;
+
+      if (coverPivot && coverPivot.rotation) {
+        coverPivot.rotation.z = c * 3.3;
+      }
       var gl = smooth((t - T.glow0) / (T.glow1 - T.glow0));
       bookLight.intensity = gl * 7;
-      bookGlow.material.opacity = gl * 0.9;
+      if (bookGlow && bookGlow.material) {
+        bookGlow.material.opacity = gl * 0.9;
+        }
       pageMat.emissiveIntensity = gl * 0.55;
       spkMat.opacity = gl * 0.95;
       shafts.forEach(function (s, i) { s.material.opacity = [0.13, 0.17, 0.12][i] * (0.85 + 0.15 * Math.sin(t * 0.9 + i * 2)); });
